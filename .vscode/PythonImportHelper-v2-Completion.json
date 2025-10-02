@@ -1,0 +1,1692 @@
+[
+    {
+        "label": "ABC",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "abstractmethod",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "ABC",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "abstractmethod",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "ABC",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "abstractmethod",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "ABC",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "abstractmethod",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "ABC",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "abstractmethod",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "ABC",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "abstractmethod",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "ABC",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "abstractmethod",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "ABC",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "abstractmethod",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "ABC",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "abstractmethod",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "ABC",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "abstractmethod",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "ABC",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "abstractmethod",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "ABC",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "abstractmethod",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "ABC",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "abstractmethod",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "ABC",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "abstractmethod",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "ABC",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "abstractmethod",
+        "importPath": "abc",
+        "description": "abc",
+        "isExtraImport": true,
+        "detail": "abc",
+        "documentation": {}
+    },
+    {
+        "label": "pandas",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "pandas",
+        "description": "pandas",
+        "detail": "pandas",
+        "documentation": {}
+    },
+    {
+        "label": "matplotlib.pyplot",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "matplotlib.pyplot",
+        "description": "matplotlib.pyplot",
+        "detail": "matplotlib.pyplot",
+        "documentation": {}
+    },
+    {
+        "label": "seaborn",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "seaborn",
+        "description": "seaborn",
+        "detail": "seaborn",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "ml_pipeline",
+        "importPath": "pipelines.training_pipeline",
+        "description": "pipelines.training_pipeline",
+        "isExtraImport": true,
+        "detail": "pipelines.training_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "ml_pipeline",
+        "importPath": "pipelines.training_pipeline",
+        "description": "pipelines.training_pipeline",
+        "isExtraImport": true,
+        "detail": "pipelines.training_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "dynamic_importer",
+        "importPath": "steps.dynamic_importer",
+        "description": "steps.dynamic_importer",
+        "isExtraImport": true,
+        "detail": "steps.dynamic_importer",
+        "documentation": {}
+    },
+    {
+        "label": "model_loader",
+        "importPath": "steps.model_loader",
+        "description": "steps.model_loader",
+        "isExtraImport": true,
+        "detail": "steps.model_loader",
+        "documentation": {}
+    },
+    {
+        "label": "prediction_service_loader",
+        "importPath": "steps.prediction_service_loader",
+        "description": "steps.prediction_service_loader",
+        "isExtraImport": true,
+        "detail": "steps.prediction_service_loader",
+        "documentation": {}
+    },
+    {
+        "label": "predictor",
+        "importPath": "steps.predictor",
+        "description": "steps.predictor",
+        "isExtraImport": true,
+        "detail": "steps.predictor",
+        "documentation": {}
+    },
+    {
+        "label": "pipeline",
+        "importPath": "zenml",
+        "description": "zenml",
+        "isExtraImport": true,
+        "detail": "zenml",
+        "documentation": {}
+    },
+    {
+        "label": "Model",
+        "importPath": "zenml",
+        "description": "zenml",
+        "isExtraImport": true,
+        "detail": "zenml",
+        "documentation": {}
+    },
+    {
+        "label": "pipeline",
+        "importPath": "zenml",
+        "description": "zenml",
+        "isExtraImport": true,
+        "detail": "zenml",
+        "documentation": {}
+    },
+    {
+        "label": "step",
+        "importPath": "zenml",
+        "description": "zenml",
+        "isExtraImport": true,
+        "detail": "zenml",
+        "documentation": {}
+    },
+    {
+        "label": "step",
+        "importPath": "zenml",
+        "description": "zenml",
+        "isExtraImport": true,
+        "detail": "zenml",
+        "documentation": {}
+    },
+    {
+        "label": "step",
+        "importPath": "zenml",
+        "description": "zenml",
+        "isExtraImport": true,
+        "detail": "zenml",
+        "documentation": {}
+    },
+    {
+        "label": "step",
+        "importPath": "zenml",
+        "description": "zenml",
+        "isExtraImport": true,
+        "detail": "zenml",
+        "documentation": {}
+    },
+    {
+        "label": "step",
+        "importPath": "zenml",
+        "description": "zenml",
+        "isExtraImport": true,
+        "detail": "zenml",
+        "documentation": {}
+    },
+    {
+        "label": "step",
+        "importPath": "zenml",
+        "description": "zenml",
+        "isExtraImport": true,
+        "detail": "zenml",
+        "documentation": {}
+    },
+    {
+        "label": "ArtifactConfig",
+        "importPath": "zenml",
+        "description": "zenml",
+        "isExtraImport": true,
+        "detail": "zenml",
+        "documentation": {}
+    },
+    {
+        "label": "step",
+        "importPath": "zenml",
+        "description": "zenml",
+        "isExtraImport": true,
+        "detail": "zenml",
+        "documentation": {}
+    },
+    {
+        "label": "Model",
+        "importPath": "zenml",
+        "description": "zenml",
+        "isExtraImport": true,
+        "detail": "zenml",
+        "documentation": {}
+    },
+    {
+        "label": "step",
+        "importPath": "zenml",
+        "description": "zenml",
+        "isExtraImport": true,
+        "detail": "zenml",
+        "documentation": {}
+    },
+    {
+        "label": "Model",
+        "importPath": "zenml",
+        "description": "zenml",
+        "isExtraImport": true,
+        "detail": "zenml",
+        "documentation": {}
+    },
+    {
+        "label": "step",
+        "importPath": "zenml",
+        "description": "zenml",
+        "isExtraImport": true,
+        "detail": "zenml",
+        "documentation": {}
+    },
+    {
+        "label": "step",
+        "importPath": "zenml",
+        "description": "zenml",
+        "isExtraImport": true,
+        "detail": "zenml",
+        "documentation": {}
+    },
+    {
+        "label": "step",
+        "importPath": "zenml",
+        "description": "zenml",
+        "isExtraImport": true,
+        "detail": "zenml",
+        "documentation": {}
+    },
+    {
+        "label": "step",
+        "importPath": "zenml",
+        "description": "zenml",
+        "isExtraImport": true,
+        "detail": "zenml",
+        "documentation": {}
+    },
+    {
+        "label": "mlflow_model_deployer_step",
+        "importPath": "zenml.integrations.mlflow.steps",
+        "description": "zenml.integrations.mlflow.steps",
+        "isExtraImport": true,
+        "detail": "zenml.integrations.mlflow.steps",
+        "documentation": {}
+    },
+    {
+        "label": "data_ingestion_step",
+        "importPath": "steps.data_ingestion_step",
+        "description": "steps.data_ingestion_step",
+        "isExtraImport": true,
+        "detail": "steps.data_ingestion_step",
+        "documentation": {}
+    },
+    {
+        "label": "data_splitter_step",
+        "importPath": "steps.data_splitter_step",
+        "description": "steps.data_splitter_step",
+        "isExtraImport": true,
+        "detail": "steps.data_splitter_step",
+        "documentation": {}
+    },
+    {
+        "label": "feature_engineering_step",
+        "importPath": "steps.feature_engineering_step",
+        "description": "steps.feature_engineering_step",
+        "isExtraImport": true,
+        "detail": "steps.feature_engineering_step",
+        "documentation": {}
+    },
+    {
+        "label": "handle_missing_values_step",
+        "importPath": "steps.handle_missing_values_step",
+        "description": "steps.handle_missing_values_step",
+        "isExtraImport": true,
+        "detail": "steps.handle_missing_values_step",
+        "documentation": {}
+    },
+    {
+        "label": "model_building_step",
+        "importPath": "steps.model_building_step",
+        "description": "steps.model_building_step",
+        "isExtraImport": true,
+        "detail": "steps.model_building_step",
+        "documentation": {}
+    },
+    {
+        "label": "model_evaluator_step",
+        "importPath": "steps.model_evaluator_step",
+        "description": "steps.model_evaluator_step",
+        "isExtraImport": true,
+        "detail": "steps.model_evaluator_step",
+        "documentation": {}
+    },
+    {
+        "label": "outlier_detection_step",
+        "importPath": "steps.outlier_detection_step",
+        "description": "steps.outlier_detection_step",
+        "isExtraImport": true,
+        "detail": "steps.outlier_detection_step",
+        "documentation": {}
+    },
+    {
+        "label": "logging",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "logging",
+        "description": "logging",
+        "detail": "logging",
+        "documentation": {}
+    },
+    {
+        "label": "train_test_split",
+        "importPath": "sklearn.model_selection",
+        "description": "sklearn.model_selection",
+        "isExtraImport": true,
+        "detail": "sklearn.model_selection",
+        "documentation": {}
+    },
+    {
+        "label": "numpy",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "numpy",
+        "description": "numpy",
+        "detail": "numpy",
+        "documentation": {}
+    },
+    {
+        "label": "MinMaxScaler",
+        "importPath": "sklearn.preprocessing",
+        "description": "sklearn.preprocessing",
+        "isExtraImport": true,
+        "detail": "sklearn.preprocessing",
+        "documentation": {}
+    },
+    {
+        "label": "OneHotEncoder",
+        "importPath": "sklearn.preprocessing",
+        "description": "sklearn.preprocessing",
+        "isExtraImport": true,
+        "detail": "sklearn.preprocessing",
+        "documentation": {}
+    },
+    {
+        "label": "StandardScaler",
+        "importPath": "sklearn.preprocessing",
+        "description": "sklearn.preprocessing",
+        "isExtraImport": true,
+        "detail": "sklearn.preprocessing",
+        "documentation": {}
+    },
+    {
+        "label": "StandardScaler",
+        "importPath": "sklearn.preprocessing",
+        "description": "sklearn.preprocessing",
+        "isExtraImport": true,
+        "detail": "sklearn.preprocessing",
+        "documentation": {}
+    },
+    {
+        "label": "OneHotEncoder",
+        "importPath": "sklearn.preprocessing",
+        "description": "sklearn.preprocessing",
+        "isExtraImport": true,
+        "detail": "sklearn.preprocessing",
+        "documentation": {}
+    },
+    {
+        "label": "zipfile",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "zipfile",
+        "description": "zipfile",
+        "detail": "zipfile",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Tuple",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Annotated",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Tuple",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "RegressorMixin",
+        "importPath": "sklearn.base",
+        "description": "sklearn.base",
+        "isExtraImport": true,
+        "detail": "sklearn.base",
+        "documentation": {}
+    },
+    {
+        "label": "RegressorMixin",
+        "importPath": "sklearn.base",
+        "description": "sklearn.base",
+        "isExtraImport": true,
+        "detail": "sklearn.base",
+        "documentation": {}
+    },
+    {
+        "label": "RegressorMixin",
+        "importPath": "sklearn.base",
+        "description": "sklearn.base",
+        "isExtraImport": true,
+        "detail": "sklearn.base",
+        "documentation": {}
+    },
+    {
+        "label": "LinearRegression",
+        "importPath": "sklearn.linear_model",
+        "description": "sklearn.linear_model",
+        "isExtraImport": true,
+        "detail": "sklearn.linear_model",
+        "documentation": {}
+    },
+    {
+        "label": "LinearRegression",
+        "importPath": "sklearn.linear_model",
+        "description": "sklearn.linear_model",
+        "isExtraImport": true,
+        "detail": "sklearn.linear_model",
+        "documentation": {}
+    },
+    {
+        "label": "Pipeline",
+        "importPath": "sklearn.pipeline",
+        "description": "sklearn.pipeline",
+        "isExtraImport": true,
+        "detail": "sklearn.pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "Pipeline",
+        "importPath": "sklearn.pipeline",
+        "description": "sklearn.pipeline",
+        "isExtraImport": true,
+        "detail": "sklearn.pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "Pipeline",
+        "importPath": "sklearn.pipeline",
+        "description": "sklearn.pipeline",
+        "isExtraImport": true,
+        "detail": "sklearn.pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "Pipeline",
+        "importPath": "sklearn.pipeline",
+        "description": "sklearn.pipeline",
+        "isExtraImport": true,
+        "detail": "sklearn.pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "mean_squared_error",
+        "importPath": "sklearn.metrics",
+        "description": "sklearn.metrics",
+        "isExtraImport": true,
+        "detail": "sklearn.metrics",
+        "documentation": {}
+    },
+    {
+        "label": "r2_score",
+        "importPath": "sklearn.metrics",
+        "description": "sklearn.metrics",
+        "isExtraImport": true,
+        "detail": "sklearn.metrics",
+        "documentation": {}
+    },
+    {
+        "label": "DataIngestorFactory",
+        "importPath": "src.ingest_data",
+        "description": "src.ingest_data",
+        "isExtraImport": true,
+        "detail": "src.ingest_data",
+        "documentation": {}
+    },
+    {
+        "label": "DataSplitter",
+        "importPath": "src.data_splitter",
+        "description": "src.data_splitter",
+        "isExtraImport": true,
+        "detail": "src.data_splitter",
+        "documentation": {}
+    },
+    {
+        "label": "SimpleTrainTestSplitStrategy",
+        "importPath": "src.data_splitter",
+        "description": "src.data_splitter",
+        "isExtraImport": true,
+        "detail": "src.data_splitter",
+        "documentation": {}
+    },
+    {
+        "label": "FeatureEngineer",
+        "importPath": "src.feature_engineering",
+        "description": "src.feature_engineering",
+        "isExtraImport": true,
+        "detail": "src.feature_engineering",
+        "documentation": {}
+    },
+    {
+        "label": "LogTransformation",
+        "importPath": "src.feature_engineering",
+        "description": "src.feature_engineering",
+        "isExtraImport": true,
+        "detail": "src.feature_engineering",
+        "documentation": {}
+    },
+    {
+        "label": "MinMaxScaling",
+        "importPath": "src.feature_engineering",
+        "description": "src.feature_engineering",
+        "isExtraImport": true,
+        "detail": "src.feature_engineering",
+        "documentation": {}
+    },
+    {
+        "label": "OneHotEncoding",
+        "importPath": "src.feature_engineering",
+        "description": "src.feature_engineering",
+        "isExtraImport": true,
+        "detail": "src.feature_engineering",
+        "documentation": {}
+    },
+    {
+        "label": "StandardScaling",
+        "importPath": "src.feature_engineering",
+        "description": "src.feature_engineering",
+        "isExtraImport": true,
+        "detail": "src.feature_engineering",
+        "documentation": {}
+    },
+    {
+        "label": "DropMissingValuesStrategy",
+        "importPath": "src.handle_missing_values",
+        "description": "src.handle_missing_values",
+        "isExtraImport": true,
+        "detail": "src.handle_missing_values",
+        "documentation": {}
+    },
+    {
+        "label": "FillMissingValuesStrategy",
+        "importPath": "src.handle_missing_values",
+        "description": "src.handle_missing_values",
+        "isExtraImport": true,
+        "detail": "src.handle_missing_values",
+        "documentation": {}
+    },
+    {
+        "label": "MissingValueHandler",
+        "importPath": "src.handle_missing_values",
+        "description": "src.handle_missing_values",
+        "isExtraImport": true,
+        "detail": "src.handle_missing_values",
+        "documentation": {}
+    },
+    {
+        "label": "mlflow",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "mlflow",
+        "description": "mlflow",
+        "detail": "mlflow",
+        "documentation": {}
+    },
+    {
+        "label": "ColumnTransformer",
+        "importPath": "sklearn.compose",
+        "description": "sklearn.compose",
+        "isExtraImport": true,
+        "detail": "sklearn.compose",
+        "documentation": {}
+    },
+    {
+        "label": "SimpleImputer",
+        "importPath": "sklearn.impute",
+        "description": "sklearn.impute",
+        "isExtraImport": true,
+        "detail": "sklearn.impute",
+        "documentation": {}
+    },
+    {
+        "label": "Client",
+        "importPath": "zenml.client",
+        "description": "zenml.client",
+        "isExtraImport": true,
+        "detail": "zenml.client",
+        "documentation": {}
+    },
+    {
+        "label": "ModelEvaluator",
+        "importPath": "src.model_evaluator",
+        "description": "src.model_evaluator",
+        "isExtraImport": true,
+        "detail": "src.model_evaluator",
+        "documentation": {}
+    },
+    {
+        "label": "RegressionModelEvaluationStrategy",
+        "importPath": "src.model_evaluator",
+        "description": "src.model_evaluator",
+        "isExtraImport": true,
+        "detail": "src.model_evaluator",
+        "documentation": {}
+    },
+    {
+        "label": "OutlierDetector",
+        "importPath": "src.outlier_detection",
+        "description": "src.outlier_detection",
+        "isExtraImport": true,
+        "detail": "src.outlier_detection",
+        "documentation": {}
+    },
+    {
+        "label": "ZScoreOutlierDetection",
+        "importPath": "src.outlier_detection",
+        "description": "src.outlier_detection",
+        "isExtraImport": true,
+        "detail": "src.outlier_detection",
+        "documentation": {}
+    },
+    {
+        "label": "MLFlowModelDeployer",
+        "importPath": "zenml.integrations.mlflow.model_deployers",
+        "description": "zenml.integrations.mlflow.model_deployers",
+        "isExtraImport": true,
+        "detail": "zenml.integrations.mlflow.model_deployers",
+        "documentation": {}
+    },
+    {
+        "label": "MLFlowDeploymentService",
+        "importPath": "zenml.integrations.mlflow.services",
+        "description": "zenml.integrations.mlflow.services",
+        "isExtraImport": true,
+        "detail": "zenml.integrations.mlflow.services",
+        "documentation": {}
+    },
+    {
+        "label": "MLFlowDeploymentService",
+        "importPath": "zenml.integrations.mlflow.services",
+        "description": "zenml.integrations.mlflow.services",
+        "isExtraImport": true,
+        "detail": "zenml.integrations.mlflow.services",
+        "documentation": {}
+    },
+    {
+        "label": "json",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "json",
+        "description": "json",
+        "detail": "json",
+        "documentation": {}
+    },
+    {
+        "label": "click",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "click",
+        "description": "click",
+        "detail": "click",
+        "documentation": {}
+    },
+    {
+        "label": "continuous_deployment_pipeline",
+        "importPath": "pipelines.deployment_pipeline",
+        "description": "pipelines.deployment_pipeline",
+        "isExtraImport": true,
+        "detail": "pipelines.deployment_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "inference_pipeline",
+        "importPath": "pipelines.deployment_pipeline",
+        "description": "pipelines.deployment_pipeline",
+        "isExtraImport": true,
+        "detail": "pipelines.deployment_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "print",
+        "importPath": "rich",
+        "description": "rich",
+        "isExtraImport": true,
+        "detail": "rich",
+        "documentation": {}
+    },
+    {
+        "label": "get_tracking_uri",
+        "importPath": "zenml.integrations.mlflow.mlflow_utils",
+        "description": "zenml.integrations.mlflow.mlflow_utils",
+        "isExtraImport": true,
+        "detail": "zenml.integrations.mlflow.mlflow_utils",
+        "documentation": {}
+    },
+    {
+        "label": "get_tracking_uri",
+        "importPath": "zenml.integrations.mlflow.mlflow_utils",
+        "description": "zenml.integrations.mlflow.mlflow_utils",
+        "isExtraImport": true,
+        "detail": "zenml.integrations.mlflow.mlflow_utils",
+        "documentation": {}
+    },
+    {
+        "label": "MLFlowModelDeployer",
+        "importPath": "zenml.integrations.mlflow.model_deployers.mlflow_model_deployer",
+        "description": "zenml.integrations.mlflow.model_deployers.mlflow_model_deployer",
+        "isExtraImport": true,
+        "detail": "zenml.integrations.mlflow.model_deployers.mlflow_model_deployer",
+        "documentation": {}
+    },
+    {
+        "label": "requests",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "requests",
+        "description": "requests",
+        "detail": "requests",
+        "documentation": {}
+    },
+    {
+        "label": "DataInspectionStrategy",
+        "kind": 6,
+        "importPath": "prices-predictor-system.analysis.analyze_src.basic_data_inspection",
+        "description": "prices-predictor-system.analysis.analyze_src.basic_data_inspection",
+        "peekOfCode": "class DataInspectionStrategy(ABC):\n    @abstractmethod\n    def inspect(self, df: pd.DataFrame):\n        \"\"\"\n        Perform a specific type of data inspection.\n        Parameters:\n        df (pd.DataFrame): The dataframe on which the inspection is to be performed.\n        Returns:\n        None: This method prints the inspection results directly.\n        \"\"\"",
+        "detail": "prices-predictor-system.analysis.analyze_src.basic_data_inspection",
+        "documentation": {}
+    },
+    {
+        "label": "DataTypesInspectionStrategy",
+        "kind": 6,
+        "importPath": "prices-predictor-system.analysis.analyze_src.basic_data_inspection",
+        "description": "prices-predictor-system.analysis.analyze_src.basic_data_inspection",
+        "peekOfCode": "class DataTypesInspectionStrategy(DataInspectionStrategy):\n    def inspect(self, df: pd.DataFrame):\n        \"\"\"\n        Inspects and prints the data types and non-null counts of the dataframe columns.\n        Parameters:\n        df (pd.DataFrame): The dataframe to be inspected.\n        Returns:\n        None: Prints the data types and non-null counts to the console.\n        \"\"\"\n        print(\"\\nData Types and Non-null Counts:\")",
+        "detail": "prices-predictor-system.analysis.analyze_src.basic_data_inspection",
+        "documentation": {}
+    },
+    {
+        "label": "SummaryStatisticsInspectionStrategy",
+        "kind": 6,
+        "importPath": "prices-predictor-system.analysis.analyze_src.basic_data_inspection",
+        "description": "prices-predictor-system.analysis.analyze_src.basic_data_inspection",
+        "peekOfCode": "class SummaryStatisticsInspectionStrategy(DataInspectionStrategy):\n    def inspect(self, df: pd.DataFrame):\n        \"\"\"\n        Prints summary statistics for numerical and categorical features.\n        Parameters:\n        df (pd.DataFrame): The dataframe to be inspected.\n        Returns:\n        None: Prints summary statistics to the console.\n        \"\"\"\n        print(\"\\nSummary Statistics (Numerical Features):\")",
+        "detail": "prices-predictor-system.analysis.analyze_src.basic_data_inspection",
+        "documentation": {}
+    },
+    {
+        "label": "DataInspector",
+        "kind": 6,
+        "importPath": "prices-predictor-system.analysis.analyze_src.basic_data_inspection",
+        "description": "prices-predictor-system.analysis.analyze_src.basic_data_inspection",
+        "peekOfCode": "class DataInspector:\n    def __init__(self, strategy: DataInspectionStrategy):\n        \"\"\"\n        Initializes the DataInspector with a specific inspection strategy.\n        Parameters:\n        strategy (DataInspectionStrategy): The strategy to be used for data inspection.\n        Returns:\n        None\n        \"\"\"\n        self._strategy = strategy",
+        "detail": "prices-predictor-system.analysis.analyze_src.basic_data_inspection",
+        "documentation": {}
+    },
+    {
+        "label": "BivariateAnalysisStrategy",
+        "kind": 6,
+        "importPath": "prices-predictor-system.analysis.analyze_src.bivariate_analysis",
+        "description": "prices-predictor-system.analysis.analyze_src.bivariate_analysis",
+        "peekOfCode": "class BivariateAnalysisStrategy(ABC):\n    @abstractmethod\n    def analyze(self, df: pd.DataFrame, feature1: str, feature2: str):\n        \"\"\"\n        Perform bivariate analysis on two features of the dataframe.\n        Parameters:\n        df (pd.DataFrame): The dataframe containing the data.\n        feature1 (str): The name of the first feature/column to be analyzed.\n        feature2 (str): The name of the second feature/column to be analyzed.\n        Returns:",
+        "detail": "prices-predictor-system.analysis.analyze_src.bivariate_analysis",
+        "documentation": {}
+    },
+    {
+        "label": "NumericalVsNumericalAnalysis",
+        "kind": 6,
+        "importPath": "prices-predictor-system.analysis.analyze_src.bivariate_analysis",
+        "description": "prices-predictor-system.analysis.analyze_src.bivariate_analysis",
+        "peekOfCode": "class NumericalVsNumericalAnalysis(BivariateAnalysisStrategy):\n    def analyze(self, df: pd.DataFrame, feature1: str, feature2: str):\n        \"\"\"\n        Plots the relationship between two numerical features using a scatter plot.\n        Parameters:\n        df (pd.DataFrame): The dataframe containing the data.\n        feature1 (str): The name of the first numerical feature/column to be analyzed.\n        feature2 (str): The name of the second numerical feature/column to be analyzed.\n        Returns:\n        None: Displays a scatter plot showing the relationship between the two features.",
+        "detail": "prices-predictor-system.analysis.analyze_src.bivariate_analysis",
+        "documentation": {}
+    },
+    {
+        "label": "CategoricalVsNumericalAnalysis",
+        "kind": 6,
+        "importPath": "prices-predictor-system.analysis.analyze_src.bivariate_analysis",
+        "description": "prices-predictor-system.analysis.analyze_src.bivariate_analysis",
+        "peekOfCode": "class CategoricalVsNumericalAnalysis(BivariateAnalysisStrategy):\n    def analyze(self, df: pd.DataFrame, feature1: str, feature2: str):\n        \"\"\"\n        Plots the relationship between a categorical feature and a numerical feature using a box plot.\n        Parameters:\n        df (pd.DataFrame): The dataframe containing the data.\n        feature1 (str): The name of the categorical feature/column to be analyzed.\n        feature2 (str): The name of the numerical feature/column to be analyzed.\n        Returns:\n        None: Displays a box plot showing the relationship between the categorical and numerical features.",
+        "detail": "prices-predictor-system.analysis.analyze_src.bivariate_analysis",
+        "documentation": {}
+    },
+    {
+        "label": "BivariateAnalyzer",
+        "kind": 6,
+        "importPath": "prices-predictor-system.analysis.analyze_src.bivariate_analysis",
+        "description": "prices-predictor-system.analysis.analyze_src.bivariate_analysis",
+        "peekOfCode": "class BivariateAnalyzer:\n    def __init__(self, strategy: BivariateAnalysisStrategy):\n        \"\"\"\n        Initializes the BivariateAnalyzer with a specific analysis strategy.\n        Parameters:\n        strategy (BivariateAnalysisStrategy): The strategy to be used for bivariate analysis.\n        Returns:\n        None\n        \"\"\"\n        self._strategy = strategy",
+        "detail": "prices-predictor-system.analysis.analyze_src.bivariate_analysis",
+        "documentation": {}
+    },
+    {
+        "label": "MissingValuesAnalysisTemplate",
+        "kind": 6,
+        "importPath": "prices-predictor-system.analysis.analyze_src.missing_values_analysis",
+        "description": "prices-predictor-system.analysis.analyze_src.missing_values_analysis",
+        "peekOfCode": "class MissingValuesAnalysisTemplate(ABC):\n    def analyze(self, df: pd.DataFrame):\n        \"\"\"\n        Performs a complete missing values analysis by identifying and visualizing missing values.\n        Parameters:\n        df (pd.DataFrame): The dataframe to be analyzed.\n        Returns:\n        None: This method performs the analysis and visualizes missing values.\n        \"\"\"\n        self.identify_missing_values(df)",
+        "detail": "prices-predictor-system.analysis.analyze_src.missing_values_analysis",
+        "documentation": {}
+    },
+    {
+        "label": "SimpleMissingValuesAnalysis",
+        "kind": 6,
+        "importPath": "prices-predictor-system.analysis.analyze_src.missing_values_analysis",
+        "description": "prices-predictor-system.analysis.analyze_src.missing_values_analysis",
+        "peekOfCode": "class SimpleMissingValuesAnalysis(MissingValuesAnalysisTemplate):\n    def identify_missing_values(self, df: pd.DataFrame):\n        \"\"\"\n        Prints the count of missing values for each column in the dataframe.\n        Parameters:\n        df (pd.DataFrame): The dataframe to be analyzed.\n        Returns:\n        None: Prints the missing values count to the console.\n        \"\"\"\n        print(\"\\nMissing Values Count by Column:\")",
+        "detail": "prices-predictor-system.analysis.analyze_src.missing_values_analysis",
+        "documentation": {}
+    },
+    {
+        "label": "MultivariateAnalysisTemplate",
+        "kind": 6,
+        "importPath": "prices-predictor-system.analysis.analyze_src.multivariate_analysis",
+        "description": "prices-predictor-system.analysis.analyze_src.multivariate_analysis",
+        "peekOfCode": "class MultivariateAnalysisTemplate(ABC):\n    def analyze(self, df: pd.DataFrame):\n        \"\"\"\n        Perform a comprehensive multivariate analysis by generating a correlation heatmap and pair plot.\n        Parameters:\n        df (pd.DataFrame): The dataframe containing the data to be analyzed.\n        Returns:\n        None: This method orchestrates the multivariate analysis process.\n        \"\"\"\n        self.generate_correlation_heatmap(df)",
+        "detail": "prices-predictor-system.analysis.analyze_src.multivariate_analysis",
+        "documentation": {}
+    },
+    {
+        "label": "SimpleMultivariateAnalysis",
+        "kind": 6,
+        "importPath": "prices-predictor-system.analysis.analyze_src.multivariate_analysis",
+        "description": "prices-predictor-system.analysis.analyze_src.multivariate_analysis",
+        "peekOfCode": "class SimpleMultivariateAnalysis(MultivariateAnalysisTemplate):\n    def generate_correlation_heatmap(self, df: pd.DataFrame):\n        \"\"\"\n        Generates and displays a correlation heatmap for the numerical features in the dataframe.\n        Parameters:\n        df (pd.DataFrame): The dataframe containing the data to be analyzed.\n        Returns:\n        None: Displays a heatmap showing correlations between numerical features.\n        \"\"\"\n        plt.figure(figsize=(12, 10))",
+        "detail": "prices-predictor-system.analysis.analyze_src.multivariate_analysis",
+        "documentation": {}
+    },
+    {
+        "label": "UnivariateAnalysisStrategy",
+        "kind": 6,
+        "importPath": "prices-predictor-system.analysis.analyze_src.univariate_analysis",
+        "description": "prices-predictor-system.analysis.analyze_src.univariate_analysis",
+        "peekOfCode": "class UnivariateAnalysisStrategy(ABC):\n    @abstractmethod\n    def analyze(self, df: pd.DataFrame, feature: str):\n        \"\"\"\n        Perform univariate analysis on a specific feature of the dataframe.\n        Parameters:\n        df (pd.DataFrame): The dataframe containing the data.\n        feature (str): The name of the feature/column to be analyzed.\n        Returns:\n        None: This method visualizes the distribution of the feature.",
+        "detail": "prices-predictor-system.analysis.analyze_src.univariate_analysis",
+        "documentation": {}
+    },
+    {
+        "label": "NumericalUnivariateAnalysis",
+        "kind": 6,
+        "importPath": "prices-predictor-system.analysis.analyze_src.univariate_analysis",
+        "description": "prices-predictor-system.analysis.analyze_src.univariate_analysis",
+        "peekOfCode": "class NumericalUnivariateAnalysis(UnivariateAnalysisStrategy):\n    def analyze(self, df: pd.DataFrame, feature: str):\n        \"\"\"\n        Plots the distribution of a numerical feature using a histogram and KDE.\n        Parameters:\n        df (pd.DataFrame): The dataframe containing the data.\n        feature (str): The name of the numerical feature/column to be analyzed.\n        Returns:\n        None: Displays a histogram with a KDE plot.\n        \"\"\"",
+        "detail": "prices-predictor-system.analysis.analyze_src.univariate_analysis",
+        "documentation": {}
+    },
+    {
+        "label": "CategoricalUnivariateAnalysis",
+        "kind": 6,
+        "importPath": "prices-predictor-system.analysis.analyze_src.univariate_analysis",
+        "description": "prices-predictor-system.analysis.analyze_src.univariate_analysis",
+        "peekOfCode": "class CategoricalUnivariateAnalysis(UnivariateAnalysisStrategy):\n    def analyze(self, df: pd.DataFrame, feature: str):\n        \"\"\"\n        Plots the distribution of a categorical feature using a bar plot.\n        Parameters:\n        df (pd.DataFrame): The dataframe containing the data.\n        feature (str): The name of the categorical feature/column to be analyzed.\n        Returns:\n        None: Displays a bar plot showing the frequency of each category.\n        \"\"\"",
+        "detail": "prices-predictor-system.analysis.analyze_src.univariate_analysis",
+        "documentation": {}
+    },
+    {
+        "label": "UnivariateAnalyzer",
+        "kind": 6,
+        "importPath": "prices-predictor-system.analysis.analyze_src.univariate_analysis",
+        "description": "prices-predictor-system.analysis.analyze_src.univariate_analysis",
+        "peekOfCode": "class UnivariateAnalyzer:\n    def __init__(self, strategy: UnivariateAnalysisStrategy):\n        \"\"\"\n        Initializes the UnivariateAnalyzer with a specific analysis strategy.\n        Parameters:\n        strategy (UnivariateAnalysisStrategy): The strategy to be used for univariate analysis.\n        Returns:\n        None\n        \"\"\"\n        self._strategy = strategy",
+        "detail": "prices-predictor-system.analysis.analyze_src.univariate_analysis",
+        "documentation": {}
+    },
+    {
+        "label": "Coffee",
+        "kind": 6,
+        "importPath": "prices-predictor-system.explanations.factory_design_patter",
+        "description": "prices-predictor-system.explanations.factory_design_patter",
+        "peekOfCode": "class Coffee(ABC):\n    @abstractmethod\n    def prepare(self):\n        pass\n# Step 2: Implement Concrete Products\nclass Espresso(Coffee):\n    def prepare(self):\n        return \"Preparing a rich and strong Espresso.\"\nclass Latte(Coffee):\n    def prepare(self):",
+        "detail": "prices-predictor-system.explanations.factory_design_patter",
+        "documentation": {}
+    },
+    {
+        "label": "Espresso",
+        "kind": 6,
+        "importPath": "prices-predictor-system.explanations.factory_design_patter",
+        "description": "prices-predictor-system.explanations.factory_design_patter",
+        "peekOfCode": "class Espresso(Coffee):\n    def prepare(self):\n        return \"Preparing a rich and strong Espresso.\"\nclass Latte(Coffee):\n    def prepare(self):\n        return \"Preparing a smooth and creamy Latte.\"\nclass Cappuccino(Coffee):\n    def prepare(self):\n        return \"Preparing a frothy Cappuccino.\"\n# Step 3: Implement the Factory (CoffeeMachine)",
+        "detail": "prices-predictor-system.explanations.factory_design_patter",
+        "documentation": {}
+    },
+    {
+        "label": "Latte",
+        "kind": 6,
+        "importPath": "prices-predictor-system.explanations.factory_design_patter",
+        "description": "prices-predictor-system.explanations.factory_design_patter",
+        "peekOfCode": "class Latte(Coffee):\n    def prepare(self):\n        return \"Preparing a smooth and creamy Latte.\"\nclass Cappuccino(Coffee):\n    def prepare(self):\n        return \"Preparing a frothy Cappuccino.\"\n# Step 3: Implement the Factory (CoffeeMachine)\nclass CoffeeMachine:\n    def make_coffee(self, coffee_type):\n        if coffee_type == \"Espresso\":",
+        "detail": "prices-predictor-system.explanations.factory_design_patter",
+        "documentation": {}
+    },
+    {
+        "label": "Cappuccino",
+        "kind": 6,
+        "importPath": "prices-predictor-system.explanations.factory_design_patter",
+        "description": "prices-predictor-system.explanations.factory_design_patter",
+        "peekOfCode": "class Cappuccino(Coffee):\n    def prepare(self):\n        return \"Preparing a frothy Cappuccino.\"\n# Step 3: Implement the Factory (CoffeeMachine)\nclass CoffeeMachine:\n    def make_coffee(self, coffee_type):\n        if coffee_type == \"Espresso\":\n            return Espresso().prepare()\n        elif coffee_type == \"Latte\":\n            return Latte().prepare()",
+        "detail": "prices-predictor-system.explanations.factory_design_patter",
+        "documentation": {}
+    },
+    {
+        "label": "CoffeeMachine",
+        "kind": 6,
+        "importPath": "prices-predictor-system.explanations.factory_design_patter",
+        "description": "prices-predictor-system.explanations.factory_design_patter",
+        "peekOfCode": "class CoffeeMachine:\n    def make_coffee(self, coffee_type):\n        if coffee_type == \"Espresso\":\n            return Espresso().prepare()\n        elif coffee_type == \"Latte\":\n            return Latte().prepare()\n        elif coffee_type == \"Cappuccino\":\n            return Cappuccino().prepare()\n        else:\n            return \"Unknown coffee type!\"",
+        "detail": "prices-predictor-system.explanations.factory_design_patter",
+        "documentation": {}
+    },
+    {
+        "label": "PaymentMethod",
+        "kind": 6,
+        "importPath": "prices-predictor-system.explanations.strategy_design_pattern",
+        "description": "prices-predictor-system.explanations.strategy_design_pattern",
+        "peekOfCode": "class PaymentMethod(ABC):\n    @abstractmethod\n    def pay(self, amount):\n        pass\n# Step 2: Implement Concrete Strategies\nclass CreditCardPayment(PaymentMethod):\n    def pay(self, amount):\n        return f\"Paying {amount} using Credit Card.\"\nclass PayPalPayment(PaymentMethod):\n    def pay(self, amount):",
+        "detail": "prices-predictor-system.explanations.strategy_design_pattern",
+        "documentation": {}
+    },
+    {
+        "label": "CreditCardPayment",
+        "kind": 6,
+        "importPath": "prices-predictor-system.explanations.strategy_design_pattern",
+        "description": "prices-predictor-system.explanations.strategy_design_pattern",
+        "peekOfCode": "class CreditCardPayment(PaymentMethod):\n    def pay(self, amount):\n        return f\"Paying {amount} using Credit Card.\"\nclass PayPalPayment(PaymentMethod):\n    def pay(self, amount):\n        return f\"Paying {amount} using PayPal.\"\nclass BitcoinPayment(PaymentMethod):\n    def pay(self, amount):\n        return f\"Paying {amount} using Bitcoin.\"\n# Step 3: Implement the Context",
+        "detail": "prices-predictor-system.explanations.strategy_design_pattern",
+        "documentation": {}
+    },
+    {
+        "label": "PayPalPayment",
+        "kind": 6,
+        "importPath": "prices-predictor-system.explanations.strategy_design_pattern",
+        "description": "prices-predictor-system.explanations.strategy_design_pattern",
+        "peekOfCode": "class PayPalPayment(PaymentMethod):\n    def pay(self, amount):\n        return f\"Paying {amount} using PayPal.\"\nclass BitcoinPayment(PaymentMethod):\n    def pay(self, amount):\n        return f\"Paying {amount} using Bitcoin.\"\n# Step 3: Implement the Context\nclass ShoppingCart:\n    def __init__(self, payment_method: PaymentMethod):\n        self.payment_method = payment_method",
+        "detail": "prices-predictor-system.explanations.strategy_design_pattern",
+        "documentation": {}
+    },
+    {
+        "label": "BitcoinPayment",
+        "kind": 6,
+        "importPath": "prices-predictor-system.explanations.strategy_design_pattern",
+        "description": "prices-predictor-system.explanations.strategy_design_pattern",
+        "peekOfCode": "class BitcoinPayment(PaymentMethod):\n    def pay(self, amount):\n        return f\"Paying {amount} using Bitcoin.\"\n# Step 3: Implement the Context\nclass ShoppingCart:\n    def __init__(self, payment_method: PaymentMethod):\n        self.payment_method = payment_method\n    def checkout(self, amount):\n        return self.payment_method.pay(amount)\n# Step 4: Use the Strategy in the Context",
+        "detail": "prices-predictor-system.explanations.strategy_design_pattern",
+        "documentation": {}
+    },
+    {
+        "label": "ShoppingCart",
+        "kind": 6,
+        "importPath": "prices-predictor-system.explanations.strategy_design_pattern",
+        "description": "prices-predictor-system.explanations.strategy_design_pattern",
+        "peekOfCode": "class ShoppingCart:\n    def __init__(self, payment_method: PaymentMethod):\n        self.payment_method = payment_method\n    def checkout(self, amount):\n        return self.payment_method.pay(amount)\n# Step 4: Use the Strategy in the Context\nif __name__ == \"__main__\":\n    cart = ShoppingCart(CreditCardPayment())\n    print(cart.checkout(100))  # Output: Paying 100 using Credit Card.\n    cart = ShoppingCart(PayPalPayment())",
+        "detail": "prices-predictor-system.explanations.strategy_design_pattern",
+        "documentation": {}
+    },
+    {
+        "label": "DiningExperience",
+        "kind": 6,
+        "importPath": "prices-predictor-system.explanations.template_design_pattern",
+        "description": "prices-predictor-system.explanations.template_design_pattern",
+        "peekOfCode": "class DiningExperience(ABC):\n    # The template method defining the skeleton of the dining experience\n    def serve_dinner(self):\n        self.serve_appetizer()\n        self.serve_main_course()\n        self.serve_dessert()\n        self.serve_beverage()\n    # Abstract methods to serve each course (to be implemented by subclasses)\n    @abstractmethod\n    def serve_appetizer(self):",
+        "detail": "prices-predictor-system.explanations.template_design_pattern",
+        "documentation": {}
+    },
+    {
+        "label": "ItalianDinner",
+        "kind": 6,
+        "importPath": "prices-predictor-system.explanations.template_design_pattern",
+        "description": "prices-predictor-system.explanations.template_design_pattern",
+        "peekOfCode": "class ItalianDinner(DiningExperience):\n    def serve_appetizer(self):\n        print(\"Serving bruschetta as appetizer.\")\n    def serve_main_course(self):\n        print(\"Serving pasta as the main course.\")\n    def serve_dessert(self):\n        print(\"Serving tiramisu as dessert.\")\n    def serve_beverage(self):\n        print(\"Serving wine as the beverage.\")\nclass ChineseDinner(DiningExperience):",
+        "detail": "prices-predictor-system.explanations.template_design_pattern",
+        "documentation": {}
+    },
+    {
+        "label": "ChineseDinner",
+        "kind": 6,
+        "importPath": "prices-predictor-system.explanations.template_design_pattern",
+        "description": "prices-predictor-system.explanations.template_design_pattern",
+        "peekOfCode": "class ChineseDinner(DiningExperience):\n    def serve_appetizer(self):\n        print(\"Serving spring rolls as appetizer.\")\n    def serve_main_course(self):\n        print(\"Serving stir-fried noodles as the main course.\")\n    def serve_dessert(self):\n        print(\"Serving fortune cookies as dessert.\")\n    def serve_beverage(self):\n        print(\"Serving tea as the beverage.\")\n# Step 3: Client code",
+        "detail": "prices-predictor-system.explanations.template_design_pattern",
+        "documentation": {}
+    },
+    {
+        "label": "continuous_deployment_pipeline",
+        "kind": 2,
+        "importPath": "prices-predictor-system.pipelines.deployment_pipeline",
+        "description": "prices-predictor-system.pipelines.deployment_pipeline",
+        "peekOfCode": "def continuous_deployment_pipeline():\n    \"\"\"Run a training job and deploy an MLflow model deployment.\"\"\"\n    # Run the training pipeline\n    trained_model = ml_pipeline()  # No need for is_promoted return value anymore\n    # (Re)deploy the trained model\n    mlflow_model_deployer_step(workers=3, deploy_decision=True, model=trained_model)\n@pipeline(enable_cache=False)\ndef inference_pipeline():\n    \"\"\"Run a batch inference job with data loaded from an API.\"\"\"\n    # Load batch data for inference",
+        "detail": "prices-predictor-system.pipelines.deployment_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "inference_pipeline",
+        "kind": 2,
+        "importPath": "prices-predictor-system.pipelines.deployment_pipeline",
+        "description": "prices-predictor-system.pipelines.deployment_pipeline",
+        "peekOfCode": "def inference_pipeline():\n    \"\"\"Run a batch inference job with data loaded from an API.\"\"\"\n    # Load batch data for inference\n    batch_data = dynamic_importer()\n    # Load the deployed model service\n    model_deployment_service = prediction_service_loader(\n        pipeline_name=\"continuous_deployment_pipeline\",\n        step_name=\"mlflow_model_deployer_step\",\n    )\n    # Run predictions on the batch data",
+        "detail": "prices-predictor-system.pipelines.deployment_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "requirements_file",
+        "kind": 5,
+        "importPath": "prices-predictor-system.pipelines.deployment_pipeline",
+        "description": "prices-predictor-system.pipelines.deployment_pipeline",
+        "peekOfCode": "requirements_file = os.path.join(os.path.dirname(__file__), \"requirements.txt\")\n@pipeline\ndef continuous_deployment_pipeline():\n    \"\"\"Run a training job and deploy an MLflow model deployment.\"\"\"\n    # Run the training pipeline\n    trained_model = ml_pipeline()  # No need for is_promoted return value anymore\n    # (Re)deploy the trained model\n    mlflow_model_deployer_step(workers=3, deploy_decision=True, model=trained_model)\n@pipeline(enable_cache=False)\ndef inference_pipeline():",
+        "detail": "prices-predictor-system.pipelines.deployment_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "ml_pipeline",
+        "kind": 2,
+        "importPath": "prices-predictor-system.pipelines.training_pipeline",
+        "description": "prices-predictor-system.pipelines.training_pipeline",
+        "peekOfCode": "def ml_pipeline():\n    \"\"\"Define an end-to-end machine learning pipeline.\"\"\"\n    # Data Ingestion Step\n    raw_data = data_ingestion_step(\n        file_path=\"/Users/ayushsingh/Desktop/end-to-end-production-grade-projects/prices-predictor-system/data/archive.zip\"\n    )\n    # Handling Missing Values Step\n    filled_data = handle_missing_values_step(raw_data)\n    # Feature Engineering Step\n    engineered_data = feature_engineering_step(",
+        "detail": "prices-predictor-system.pipelines.training_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "DataSplittingStrategy",
+        "kind": 6,
+        "importPath": "prices-predictor-system.src.data_splitter",
+        "description": "prices-predictor-system.src.data_splitter",
+        "peekOfCode": "class DataSplittingStrategy(ABC):\n    @abstractmethod\n    def split_data(self, df: pd.DataFrame, target_column: str):\n        \"\"\"\n        Abstract method to split the data into training and testing sets.\n        Parameters:\n        df (pd.DataFrame): The input DataFrame to be split.\n        target_column (str): The name of the target column.\n        Returns:\n        X_train, X_test, y_train, y_test: The training and testing splits for features and target.",
+        "detail": "prices-predictor-system.src.data_splitter",
+        "documentation": {}
+    },
+    {
+        "label": "SimpleTrainTestSplitStrategy",
+        "kind": 6,
+        "importPath": "prices-predictor-system.src.data_splitter",
+        "description": "prices-predictor-system.src.data_splitter",
+        "peekOfCode": "class SimpleTrainTestSplitStrategy(DataSplittingStrategy):\n    def __init__(self, test_size=0.2, random_state=42):\n        \"\"\"\n        Initializes the SimpleTrainTestSplitStrategy with specific parameters.\n        Parameters:\n        test_size (float): The proportion of the dataset to include in the test split.\n        random_state (int): The seed used by the random number generator.\n        \"\"\"\n        self.test_size = test_size\n        self.random_state = random_state",
+        "detail": "prices-predictor-system.src.data_splitter",
+        "documentation": {}
+    },
+    {
+        "label": "DataSplitter",
+        "kind": 6,
+        "importPath": "prices-predictor-system.src.data_splitter",
+        "description": "prices-predictor-system.src.data_splitter",
+        "peekOfCode": "class DataSplitter:\n    def __init__(self, strategy: DataSplittingStrategy):\n        \"\"\"\n        Initializes the DataSplitter with a specific data splitting strategy.\n        Parameters:\n        strategy (DataSplittingStrategy): The strategy to be used for data splitting.\n        \"\"\"\n        self._strategy = strategy\n    def set_strategy(self, strategy: DataSplittingStrategy):\n        \"\"\"",
+        "detail": "prices-predictor-system.src.data_splitter",
+        "documentation": {}
+    },
+    {
+        "label": "FeatureEngineeringStrategy",
+        "kind": 6,
+        "importPath": "prices-predictor-system.src.feature_engineering",
+        "description": "prices-predictor-system.src.feature_engineering",
+        "peekOfCode": "class FeatureEngineeringStrategy(ABC):\n    @abstractmethod\n    def apply_transformation(self, df: pd.DataFrame) -> pd.DataFrame:\n        \"\"\"\n        Abstract method to apply feature engineering transformation to the DataFrame.\n        Parameters:\n        df (pd.DataFrame): The dataframe containing features to transform.\n        Returns:\n        pd.DataFrame: A dataframe with the applied transformations.\n        \"\"\"",
+        "detail": "prices-predictor-system.src.feature_engineering",
+        "documentation": {}
+    },
+    {
+        "label": "LogTransformation",
+        "kind": 6,
+        "importPath": "prices-predictor-system.src.feature_engineering",
+        "description": "prices-predictor-system.src.feature_engineering",
+        "peekOfCode": "class LogTransformation(FeatureEngineeringStrategy):\n    def __init__(self, features):\n        \"\"\"\n        Initializes the LogTransformation with the specific features to transform.\n        Parameters:\n        features (list): The list of features to apply the log transformation to.\n        \"\"\"\n        self.features = features\n    def apply_transformation(self, df: pd.DataFrame) -> pd.DataFrame:\n        \"\"\"",
+        "detail": "prices-predictor-system.src.feature_engineering",
+        "documentation": {}
+    },
+    {
+        "label": "StandardScaling",
+        "kind": 6,
+        "importPath": "prices-predictor-system.src.feature_engineering",
+        "description": "prices-predictor-system.src.feature_engineering",
+        "peekOfCode": "class StandardScaling(FeatureEngineeringStrategy):\n    def __init__(self, features):\n        \"\"\"\n        Initializes the StandardScaling with the specific features to scale.\n        Parameters:\n        features (list): The list of features to apply the standard scaling to.\n        \"\"\"\n        self.features = features\n        self.scaler = StandardScaler()\n    def apply_transformation(self, df: pd.DataFrame) -> pd.DataFrame:",
+        "detail": "prices-predictor-system.src.feature_engineering",
+        "documentation": {}
+    },
+    {
+        "label": "MinMaxScaling",
+        "kind": 6,
+        "importPath": "prices-predictor-system.src.feature_engineering",
+        "description": "prices-predictor-system.src.feature_engineering",
+        "peekOfCode": "class MinMaxScaling(FeatureEngineeringStrategy):\n    def __init__(self, features, feature_range=(0, 1)):\n        \"\"\"\n        Initializes the MinMaxScaling with the specific features to scale and the target range.\n        Parameters:\n        features (list): The list of features to apply the Min-Max scaling to.\n        feature_range (tuple): The target range for scaling, default is (0, 1).\n        \"\"\"\n        self.features = features\n        self.scaler = MinMaxScaler(feature_range=feature_range)",
+        "detail": "prices-predictor-system.src.feature_engineering",
+        "documentation": {}
+    },
+    {
+        "label": "OneHotEncoding",
+        "kind": 6,
+        "importPath": "prices-predictor-system.src.feature_engineering",
+        "description": "prices-predictor-system.src.feature_engineering",
+        "peekOfCode": "class OneHotEncoding(FeatureEngineeringStrategy):\n    def __init__(self, features):\n        \"\"\"\n        Initializes the OneHotEncoding with the specific features to encode.\n        Parameters:\n        features (list): The list of categorical features to apply the one-hot encoding to.\n        \"\"\"\n        self.features = features\n        self.encoder = OneHotEncoder(sparse=False, drop=\"first\")\n    def apply_transformation(self, df: pd.DataFrame) -> pd.DataFrame:",
+        "detail": "prices-predictor-system.src.feature_engineering",
+        "documentation": {}
+    },
+    {
+        "label": "FeatureEngineer",
+        "kind": 6,
+        "importPath": "prices-predictor-system.src.feature_engineering",
+        "description": "prices-predictor-system.src.feature_engineering",
+        "peekOfCode": "class FeatureEngineer:\n    def __init__(self, strategy: FeatureEngineeringStrategy):\n        \"\"\"\n        Initializes the FeatureEngineer with a specific feature engineering strategy.\n        Parameters:\n        strategy (FeatureEngineeringStrategy): The strategy to be used for feature engineering.\n        \"\"\"\n        self._strategy = strategy\n    def set_strategy(self, strategy: FeatureEngineeringStrategy):\n        \"\"\"",
+        "detail": "prices-predictor-system.src.feature_engineering",
+        "documentation": {}
+    },
+    {
+        "label": "MissingValueHandlingStrategy",
+        "kind": 6,
+        "importPath": "prices-predictor-system.src.handle_missing_values",
+        "description": "prices-predictor-system.src.handle_missing_values",
+        "peekOfCode": "class MissingValueHandlingStrategy(ABC):\n    @abstractmethod\n    def handle(self, df: pd.DataFrame) -> pd.DataFrame:\n        \"\"\"\n        Abstract method to handle missing values in the DataFrame.\n        Parameters:\n        df (pd.DataFrame): The input DataFrame containing missing values.\n        Returns:\n        pd.DataFrame: The DataFrame with missing values handled.\n        \"\"\"",
+        "detail": "prices-predictor-system.src.handle_missing_values",
+        "documentation": {}
+    },
+    {
+        "label": "DropMissingValuesStrategy",
+        "kind": 6,
+        "importPath": "prices-predictor-system.src.handle_missing_values",
+        "description": "prices-predictor-system.src.handle_missing_values",
+        "peekOfCode": "class DropMissingValuesStrategy(MissingValueHandlingStrategy):\n    def __init__(self, axis=0, thresh=None):\n        \"\"\"\n        Initializes the DropMissingValuesStrategy with specific parameters.\n        Parameters:\n        axis (int): 0 to drop rows with missing values, 1 to drop columns with missing values.\n        thresh (int): The threshold for non-NA values. Rows/Columns with less than thresh non-NA values are dropped.\n        \"\"\"\n        self.axis = axis\n        self.thresh = thresh",
+        "detail": "prices-predictor-system.src.handle_missing_values",
+        "documentation": {}
+    },
+    {
+        "label": "FillMissingValuesStrategy",
+        "kind": 6,
+        "importPath": "prices-predictor-system.src.handle_missing_values",
+        "description": "prices-predictor-system.src.handle_missing_values",
+        "peekOfCode": "class FillMissingValuesStrategy(MissingValueHandlingStrategy):\n    def __init__(self, method=\"mean\", fill_value=None):\n        \"\"\"\n        Initializes the FillMissingValuesStrategy with a specific method or fill value.\n        Parameters:\n        method (str): The method to fill missing values ('mean', 'median', 'mode', or 'constant').\n        fill_value (any): The constant value to fill missing values when method='constant'.\n        \"\"\"\n        self.method = method\n        self.fill_value = fill_value",
+        "detail": "prices-predictor-system.src.handle_missing_values",
+        "documentation": {}
+    },
+    {
+        "label": "MissingValueHandler",
+        "kind": 6,
+        "importPath": "prices-predictor-system.src.handle_missing_values",
+        "description": "prices-predictor-system.src.handle_missing_values",
+        "peekOfCode": "class MissingValueHandler:\n    def __init__(self, strategy: MissingValueHandlingStrategy):\n        \"\"\"\n        Initializes the MissingValueHandler with a specific missing value handling strategy.\n        Parameters:\n        strategy (MissingValueHandlingStrategy): The strategy to be used for handling missing values.\n        \"\"\"\n        self._strategy = strategy\n    def set_strategy(self, strategy: MissingValueHandlingStrategy):\n        \"\"\"",
+        "detail": "prices-predictor-system.src.handle_missing_values",
+        "documentation": {}
+    },
+    {
+        "label": "DataIngestor",
+        "kind": 6,
+        "importPath": "prices-predictor-system.src.ingest_data",
+        "description": "prices-predictor-system.src.ingest_data",
+        "peekOfCode": "class DataIngestor(ABC):\n    @abstractmethod\n    def ingest(self, file_path: str) -> pd.DataFrame:\n        \"\"\"Abstract method to ingest data from a given file.\"\"\"\n        pass\n# Implement a concrete class for ZIP Ingestion\nclass ZipDataIngestor(DataIngestor):\n    def ingest(self, file_path: str) -> pd.DataFrame:\n        \"\"\"Extracts a .zip file and returns the content as a pandas DataFrame.\"\"\"\n        # Ensure the file is a .zip",
+        "detail": "prices-predictor-system.src.ingest_data",
+        "documentation": {}
+    },
+    {
+        "label": "ZipDataIngestor",
+        "kind": 6,
+        "importPath": "prices-predictor-system.src.ingest_data",
+        "description": "prices-predictor-system.src.ingest_data",
+        "peekOfCode": "class ZipDataIngestor(DataIngestor):\n    def ingest(self, file_path: str) -> pd.DataFrame:\n        \"\"\"Extracts a .zip file and returns the content as a pandas DataFrame.\"\"\"\n        # Ensure the file is a .zip\n        if not file_path.endswith(\".zip\"):\n            raise ValueError(\"The provided file is not a .zip file.\")\n        # Extract the zip file\n        with zipfile.ZipFile(file_path, \"r\") as zip_ref:\n            zip_ref.extractall(\"extracted_data\")\n        # Find the extracted CSV file (assuming there is one CSV file inside the zip)",
+        "detail": "prices-predictor-system.src.ingest_data",
+        "documentation": {}
+    },
+    {
+        "label": "DataIngestorFactory",
+        "kind": 6,
+        "importPath": "prices-predictor-system.src.ingest_data",
+        "description": "prices-predictor-system.src.ingest_data",
+        "peekOfCode": "class DataIngestorFactory:\n    @staticmethod\n    def get_data_ingestor(file_extension: str) -> DataIngestor:\n        \"\"\"Returns the appropriate DataIngestor based on file extension.\"\"\"\n        if file_extension == \".zip\":\n            return ZipDataIngestor()\n        else:\n            raise ValueError(f\"No ingestor available for file extension: {file_extension}\")\n# Example usage:\nif __name__ == \"__main__\":",
+        "detail": "prices-predictor-system.src.ingest_data",
+        "documentation": {}
+    },
+    {
+        "label": "ModelBuildingStrategy",
+        "kind": 6,
+        "importPath": "prices-predictor-system.src.model_building",
+        "description": "prices-predictor-system.src.model_building",
+        "peekOfCode": "class ModelBuildingStrategy(ABC):\n    @abstractmethod\n    def build_and_train_model(self, X_train: pd.DataFrame, y_train: pd.Series) -> RegressorMixin:\n        \"\"\"\n        Abstract method to build and train a model.\n        Parameters:\n        X_train (pd.DataFrame): The training data features.\n        y_train (pd.Series): The training data labels/target.\n        Returns:\n        RegressorMixin: A trained scikit-learn model instance.",
+        "detail": "prices-predictor-system.src.model_building",
+        "documentation": {}
+    },
+    {
+        "label": "LinearRegressionStrategy",
+        "kind": 6,
+        "importPath": "prices-predictor-system.src.model_building",
+        "description": "prices-predictor-system.src.model_building",
+        "peekOfCode": "class LinearRegressionStrategy(ModelBuildingStrategy):\n    def build_and_train_model(self, X_train: pd.DataFrame, y_train: pd.Series) -> Pipeline:\n        \"\"\"\n        Builds and trains a linear regression model using scikit-learn.\n        Parameters:\n        X_train (pd.DataFrame): The training data features.\n        y_train (pd.Series): The training data labels/target.\n        Returns:\n        Pipeline: A scikit-learn pipeline with a trained Linear Regression model.\n        \"\"\"",
+        "detail": "prices-predictor-system.src.model_building",
+        "documentation": {}
+    },
+    {
+        "label": "ModelBuilder",
+        "kind": 6,
+        "importPath": "prices-predictor-system.src.model_building",
+        "description": "prices-predictor-system.src.model_building",
+        "peekOfCode": "class ModelBuilder:\n    def __init__(self, strategy: ModelBuildingStrategy):\n        \"\"\"\n        Initializes the ModelBuilder with a specific model building strategy.\n        Parameters:\n        strategy (ModelBuildingStrategy): The strategy to be used for model building.\n        \"\"\"\n        self._strategy = strategy\n    def set_strategy(self, strategy: ModelBuildingStrategy):\n        \"\"\"",
+        "detail": "prices-predictor-system.src.model_building",
+        "documentation": {}
+    },
+    {
+        "label": "ModelEvaluationStrategy",
+        "kind": 6,
+        "importPath": "prices-predictor-system.src.model_evaluator",
+        "description": "prices-predictor-system.src.model_evaluator",
+        "peekOfCode": "class ModelEvaluationStrategy(ABC):\n    @abstractmethod\n    def evaluate_model(\n        self, model: RegressorMixin, X_test: pd.DataFrame, y_test: pd.Series\n    ) -> dict:\n        \"\"\"\n        Abstract method to evaluate a model.\n        Parameters:\n        model (RegressorMixin): The trained model to evaluate.\n        X_test (pd.DataFrame): The testing data features.",
+        "detail": "prices-predictor-system.src.model_evaluator",
+        "documentation": {}
+    },
+    {
+        "label": "RegressionModelEvaluationStrategy",
+        "kind": 6,
+        "importPath": "prices-predictor-system.src.model_evaluator",
+        "description": "prices-predictor-system.src.model_evaluator",
+        "peekOfCode": "class RegressionModelEvaluationStrategy(ModelEvaluationStrategy):\n    def evaluate_model(\n        self, model: RegressorMixin, X_test: pd.DataFrame, y_test: pd.Series\n    ) -> dict:\n        \"\"\"\n        Evaluates a regression model using R-squared and Mean Squared Error.\n        Parameters:\n        model (RegressorMixin): The trained regression model to evaluate.\n        X_test (pd.DataFrame): The testing data features.\n        y_test (pd.Series): The testing data labels/target.",
+        "detail": "prices-predictor-system.src.model_evaluator",
+        "documentation": {}
+    },
+    {
+        "label": "ModelEvaluator",
+        "kind": 6,
+        "importPath": "prices-predictor-system.src.model_evaluator",
+        "description": "prices-predictor-system.src.model_evaluator",
+        "peekOfCode": "class ModelEvaluator:\n    def __init__(self, strategy: ModelEvaluationStrategy):\n        \"\"\"\n        Initializes the ModelEvaluator with a specific model evaluation strategy.\n        Parameters:\n        strategy (ModelEvaluationStrategy): The strategy to be used for model evaluation.\n        \"\"\"\n        self._strategy = strategy\n    def set_strategy(self, strategy: ModelEvaluationStrategy):\n        \"\"\"",
+        "detail": "prices-predictor-system.src.model_evaluator",
+        "documentation": {}
+    },
+    {
+        "label": "OutlierDetectionStrategy",
+        "kind": 6,
+        "importPath": "prices-predictor-system.src.outlier_detection",
+        "description": "prices-predictor-system.src.outlier_detection",
+        "peekOfCode": "class OutlierDetectionStrategy(ABC):\n    @abstractmethod\n    def detect_outliers(self, df: pd.DataFrame) -> pd.DataFrame:\n        \"\"\"\n        Abstract method to detect outliers in the given DataFrame.\n        Parameters:\n        df (pd.DataFrame): The dataframe containing features for outlier detection.\n        Returns:\n        pd.DataFrame: A boolean dataframe indicating where outliers are located.\n        \"\"\"",
+        "detail": "prices-predictor-system.src.outlier_detection",
+        "documentation": {}
+    },
+    {
+        "label": "ZScoreOutlierDetection",
+        "kind": 6,
+        "importPath": "prices-predictor-system.src.outlier_detection",
+        "description": "prices-predictor-system.src.outlier_detection",
+        "peekOfCode": "class ZScoreOutlierDetection(OutlierDetectionStrategy):\n    def __init__(self, threshold=3):\n        self.threshold = threshold\n    def detect_outliers(self, df: pd.DataFrame) -> pd.DataFrame:\n        logging.info(\"Detecting outliers using the Z-score method.\")\n        z_scores = np.abs((df - df.mean()) / df.std())\n        outliers = z_scores > self.threshold\n        logging.info(f\"Outliers detected with Z-score threshold: {self.threshold}.\")\n        return outliers\n# Concrete Strategy for IQR Based Outlier Detection",
+        "detail": "prices-predictor-system.src.outlier_detection",
+        "documentation": {}
+    },
+    {
+        "label": "IQROutlierDetection",
+        "kind": 6,
+        "importPath": "prices-predictor-system.src.outlier_detection",
+        "description": "prices-predictor-system.src.outlier_detection",
+        "peekOfCode": "class IQROutlierDetection(OutlierDetectionStrategy):\n    def detect_outliers(self, df: pd.DataFrame) -> pd.DataFrame:\n        logging.info(\"Detecting outliers using the IQR method.\")\n        Q1 = df.quantile(0.25)\n        Q3 = df.quantile(0.75)\n        IQR = Q3 - Q1\n        outliers = (df < (Q1 - 1.5 * IQR)) | (df > (Q3 + 1.5 * IQR))\n        logging.info(\"Outliers detected using the IQR method.\")\n        return outliers\n# Context Class for Outlier Detection and Handling",
+        "detail": "prices-predictor-system.src.outlier_detection",
+        "documentation": {}
+    },
+    {
+        "label": "OutlierDetector",
+        "kind": 6,
+        "importPath": "prices-predictor-system.src.outlier_detection",
+        "description": "prices-predictor-system.src.outlier_detection",
+        "peekOfCode": "class OutlierDetector:\n    def __init__(self, strategy: OutlierDetectionStrategy):\n        self._strategy = strategy\n    def set_strategy(self, strategy: OutlierDetectionStrategy):\n        logging.info(\"Switching outlier detection strategy.\")\n        self._strategy = strategy\n    def detect_outliers(self, df: pd.DataFrame) -> pd.DataFrame:\n        logging.info(\"Executing outlier detection strategy.\")\n        return self._strategy.detect_outliers(df)\n    def handle_outliers(self, df: pd.DataFrame, method=\"remove\", **kwargs) -> pd.DataFrame:",
+        "detail": "prices-predictor-system.src.outlier_detection",
+        "documentation": {}
+    },
+    {
+        "label": "data_ingestion_step",
+        "kind": 2,
+        "importPath": "prices-predictor-system.steps.data_ingestion_step",
+        "description": "prices-predictor-system.steps.data_ingestion_step",
+        "peekOfCode": "def data_ingestion_step(file_path: str) -> pd.DataFrame:\n    \"\"\"Ingest data from a ZIP file using the appropriate DataIngestor.\"\"\"\n    # Determine the file extension\n    file_extension = \".zip\"  # Since we're dealing with ZIP files, this is hardcoded\n    # Get the appropriate DataIngestor\n    data_ingestor = DataIngestorFactory.get_data_ingestor(file_extension)\n    # Ingest the data and load it into a DataFrame\n    df = data_ingestor.ingest(file_path)\n    return df",
+        "detail": "prices-predictor-system.steps.data_ingestion_step",
+        "documentation": {}
+    },
+    {
+        "label": "data_splitter_step",
+        "kind": 2,
+        "importPath": "prices-predictor-system.steps.data_splitter_step",
+        "description": "prices-predictor-system.steps.data_splitter_step",
+        "peekOfCode": "def data_splitter_step(\n    df: pd.DataFrame, target_column: str\n) -> Tuple[pd.DataFrame, pd.DataFrame, pd.Series, pd.Series]:\n    \"\"\"Splits the data into training and testing sets using DataSplitter and a chosen strategy.\"\"\"\n    splitter = DataSplitter(strategy=SimpleTrainTestSplitStrategy())\n    X_train, X_test, y_train, y_test = splitter.split(df, target_column)\n    return X_train, X_test, y_train, y_test",
+        "detail": "prices-predictor-system.steps.data_splitter_step",
+        "documentation": {}
+    },
+    {
+        "label": "dynamic_importer",
+        "kind": 2,
+        "importPath": "prices-predictor-system.steps.dynamic_importer",
+        "description": "prices-predictor-system.steps.dynamic_importer",
+        "peekOfCode": "def dynamic_importer() -> str:\n    \"\"\"Dynamically imports data for testing out the model.\"\"\"\n    # Here, we simulate importing or generating some data.\n    # In a real-world scenario, this could be an API call, database query, or loading from a file.\n    data = {\n        \"Order\": [1, 2],\n        \"PID\": [526301100, 526301101],\n        \"MS SubClass\": [60, 20],\n        \"Lot Frontage\": [65.0, 80.0],\n        \"Lot Area\": [8450, 9600],",
+        "detail": "prices-predictor-system.steps.dynamic_importer",
+        "documentation": {}
+    },
+    {
+        "label": "feature_engineering_step",
+        "kind": 2,
+        "importPath": "prices-predictor-system.steps.feature_engineering_step",
+        "description": "prices-predictor-system.steps.feature_engineering_step",
+        "peekOfCode": "def feature_engineering_step(\n    df: pd.DataFrame, strategy: str = \"log\", features: list = None\n) -> pd.DataFrame:\n    \"\"\"Performs feature engineering using FeatureEngineer and selected strategy.\"\"\"\n    # Ensure features is a list, even if not provided\n    if features is None:\n        features = []  # or raise an error if features are required\n    if strategy == \"log\":\n        engineer = FeatureEngineer(LogTransformation(features))\n    elif strategy == \"standard_scaling\":",
+        "detail": "prices-predictor-system.steps.feature_engineering_step",
+        "documentation": {}
+    },
+    {
+        "label": "handle_missing_values_step",
+        "kind": 2,
+        "importPath": "prices-predictor-system.steps.handle_missing_values_step",
+        "description": "prices-predictor-system.steps.handle_missing_values_step",
+        "peekOfCode": "def handle_missing_values_step(df: pd.DataFrame, strategy: str = \"mean\") -> pd.DataFrame:\n    \"\"\"Handles missing values using MissingValueHandler and the specified strategy.\"\"\"\n    if strategy == \"drop\":\n        handler = MissingValueHandler(DropMissingValuesStrategy(axis=0))\n    elif strategy in [\"mean\", \"median\", \"mode\", \"constant\"]:\n        handler = MissingValueHandler(FillMissingValuesStrategy(method=strategy))\n    else:\n        raise ValueError(f\"Unsupported missing value handling strategy: {strategy}\")\n    cleaned_df = handler.handle_missing_values(df)\n    return cleaned_df",
+        "detail": "prices-predictor-system.steps.handle_missing_values_step",
+        "documentation": {}
+    },
+    {
+        "label": "model_building_step",
+        "kind": 2,
+        "importPath": "prices-predictor-system.steps.model_building_step",
+        "description": "prices-predictor-system.steps.model_building_step",
+        "peekOfCode": "def model_building_step(\n    X_train: pd.DataFrame, y_train: pd.Series\n) -> Annotated[Pipeline, ArtifactConfig(name=\"sklearn_pipeline\", is_model_artifact=True)]:\n    \"\"\"\n    Builds and trains a Linear Regression model using scikit-learn wrapped in a pipeline.\n    Parameters:\n    X_train (pd.DataFrame): The training data features.\n    y_train (pd.Series): The training data labels/target.\n    Returns:\n    Pipeline: The trained scikit-learn pipeline including preprocessing and the Linear Regression model.",
+        "detail": "prices-predictor-system.steps.model_building_step",
+        "documentation": {}
+    },
+    {
+        "label": "experiment_tracker",
+        "kind": 5,
+        "importPath": "prices-predictor-system.steps.model_building_step",
+        "description": "prices-predictor-system.steps.model_building_step",
+        "peekOfCode": "experiment_tracker = Client().active_stack.experiment_tracker\nfrom zenml import Model\nmodel = Model(\n    name=\"prices_predictor\",\n    version=None,\n    license=\"Apache 2.0\",\n    description=\"Price prediction model for houses.\",\n)\n@step(enable_cache=False, experiment_tracker=experiment_tracker.name, model=model)\ndef model_building_step(",
+        "detail": "prices-predictor-system.steps.model_building_step",
+        "documentation": {}
+    },
+    {
+        "label": "model",
+        "kind": 5,
+        "importPath": "prices-predictor-system.steps.model_building_step",
+        "description": "prices-predictor-system.steps.model_building_step",
+        "peekOfCode": "model = Model(\n    name=\"prices_predictor\",\n    version=None,\n    license=\"Apache 2.0\",\n    description=\"Price prediction model for houses.\",\n)\n@step(enable_cache=False, experiment_tracker=experiment_tracker.name, model=model)\ndef model_building_step(\n    X_train: pd.DataFrame, y_train: pd.Series\n) -> Annotated[Pipeline, ArtifactConfig(name=\"sklearn_pipeline\", is_model_artifact=True)]:",
+        "detail": "prices-predictor-system.steps.model_building_step",
+        "documentation": {}
+    },
+    {
+        "label": "model_evaluator_step",
+        "kind": 2,
+        "importPath": "prices-predictor-system.steps.model_evaluator_step",
+        "description": "prices-predictor-system.steps.model_evaluator_step",
+        "peekOfCode": "def model_evaluator_step(\n    trained_model: Pipeline, X_test: pd.DataFrame, y_test: pd.Series\n) -> Tuple[dict, float]:\n    \"\"\"\n    Evaluates the trained model using ModelEvaluator and RegressionModelEvaluationStrategy.\n    Parameters:\n    trained_model (Pipeline): The trained pipeline containing the model and preprocessing steps.\n    X_test (pd.DataFrame): The test data features.\n    y_test (pd.Series): The test data labels/target.\n    Returns:",
+        "detail": "prices-predictor-system.steps.model_evaluator_step",
+        "documentation": {}
+    },
+    {
+        "label": "model_loader",
+        "kind": 2,
+        "importPath": "prices-predictor-system.steps.model_loader",
+        "description": "prices-predictor-system.steps.model_loader",
+        "peekOfCode": "def model_loader(model_name: str) -> Pipeline:\n    \"\"\"\n    Loads the current production model pipeline.\n    Args:\n        model_name: Name of the Model to load.\n    Returns:\n        Pipeline: The loaded scikit-learn pipeline.\n    \"\"\"\n    # Load the model by name and version\n    model = Model(name=model_name, version=\"production\")",
+        "detail": "prices-predictor-system.steps.model_loader",
+        "documentation": {}
+    },
+    {
+        "label": "outlier_detection_step",
+        "kind": 2,
+        "importPath": "prices-predictor-system.steps.outlier_detection_step",
+        "description": "prices-predictor-system.steps.outlier_detection_step",
+        "peekOfCode": "def outlier_detection_step(df: pd.DataFrame, column_name: str) -> pd.DataFrame:\n    \"\"\"Detects and removes outliers using OutlierDetector.\"\"\"\n    logging.info(f\"Starting outlier detection step with DataFrame of shape: {df.shape}\")\n    if df is None:\n        logging.error(\"Received a NoneType DataFrame.\")\n        raise ValueError(\"Input df must be a non-null pandas DataFrame.\")\n    if not isinstance(df, pd.DataFrame):\n        logging.error(f\"Expected pandas DataFrame, got {type(df)} instead.\")\n        raise ValueError(\"Input df must be a pandas DataFrame.\")\n    if column_name not in df.columns:",
+        "detail": "prices-predictor-system.steps.outlier_detection_step",
+        "documentation": {}
+    },
+    {
+        "label": "prediction_service_loader",
+        "kind": 2,
+        "importPath": "prices-predictor-system.steps.prediction_service_loader",
+        "description": "prices-predictor-system.steps.prediction_service_loader",
+        "peekOfCode": "def prediction_service_loader(pipeline_name: str, step_name: str) -> MLFlowDeploymentService:\n    \"\"\"Get the prediction service started by the deployment pipeline\"\"\"\n    # get the MLflow model deployer stack component\n    model_deployer = MLFlowModelDeployer.get_active_model_deployer()\n    # fetch existing services with same pipeline name, step name and model name\n    existing_services = model_deployer.find_model_server(\n        pipeline_name=pipeline_name,\n        pipeline_step_name=step_name,\n    )\n    if not existing_services:",
+        "detail": "prices-predictor-system.steps.prediction_service_loader",
+        "documentation": {}
+    },
+    {
+        "label": "predictor",
+        "kind": 2,
+        "importPath": "prices-predictor-system.steps.predictor",
+        "description": "prices-predictor-system.steps.predictor",
+        "peekOfCode": "def predictor(\n    service: MLFlowDeploymentService,\n    input_data: str,\n) -> np.ndarray:\n    \"\"\"Run an inference request against a prediction service.\n    Args:\n        service (MLFlowDeploymentService): The deployed MLFlow service for prediction.\n        input_data (str): The input data as a JSON string.\n    Returns:\n        np.ndarray: The model's prediction.",
+        "detail": "prices-predictor-system.steps.predictor",
+        "documentation": {}
+    },
+    {
+        "label": "run_main",
+        "kind": 2,
+        "importPath": "prices-predictor-system.run_deployment",
+        "description": "prices-predictor-system.run_deployment",
+        "peekOfCode": "def run_main(stop_service: bool):\n    \"\"\"Run the prices predictor deployment pipeline\"\"\"\n    model_name = \"prices_predictor\"\n    if stop_service:\n        # Get the MLflow model deployer stack component\n        model_deployer = MLFlowModelDeployer.get_active_model_deployer()\n        # Fetch existing services with same pipeline name, step name, and model name\n        existing_services = model_deployer.find_model_server(\n            pipeline_name=\"continuous_deployment_pipeline\",\n            pipeline_step_name=\"mlflow_model_deployer_step\",",
+        "detail": "prices-predictor-system.run_deployment",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "prices-predictor-system.run_pipeline",
+        "description": "prices-predictor-system.run_pipeline",
+        "peekOfCode": "def main():\n    \"\"\"\n    Run the ML pipeline and start the MLflow UI for experiment tracking.\n    \"\"\"\n    # Run the pipeline\n    run = ml_pipeline()\n    # You can uncomment and customize the following lines if you want to retrieve and inspect the trained model:\n    # trained_model = run[\"model_building_step\"]  # Replace with actual step name if different\n    # print(f\"Trained Model Type: {type(trained_model)}\")\n    print(",
+        "detail": "prices-predictor-system.run_pipeline",
+        "documentation": {}
+    },
+    {
+        "label": "url",
+        "kind": 5,
+        "importPath": "prices-predictor-system.sample_predict",
+        "description": "prices-predictor-system.sample_predict",
+        "peekOfCode": "url = \"http://127.0.0.1:8000/invocations\"\n# Sample input data for prediction\n# Replace the values with the actual features your model expects\ninput_data = {\n    \"dataframe_records\": [\n        {\n            \"Order\": 1,\n            \"PID\": 5286,\n            \"MS SubClass\": 20,\n            \"Lot Frontage\": 80.0,",
+        "detail": "prices-predictor-system.sample_predict",
+        "documentation": {}
+    },
+    {
+        "label": "input_data",
+        "kind": 5,
+        "importPath": "prices-predictor-system.sample_predict",
+        "description": "prices-predictor-system.sample_predict",
+        "peekOfCode": "input_data = {\n    \"dataframe_records\": [\n        {\n            \"Order\": 1,\n            \"PID\": 5286,\n            \"MS SubClass\": 20,\n            \"Lot Frontage\": 80.0,\n            \"Lot Area\": 9600,\n            \"Overall Qual\": 5,\n            \"Overall Cond\": 7,",
+        "detail": "prices-predictor-system.sample_predict",
+        "documentation": {}
+    },
+    {
+        "label": "json_data",
+        "kind": 5,
+        "importPath": "prices-predictor-system.sample_predict",
+        "description": "prices-predictor-system.sample_predict",
+        "peekOfCode": "json_data = json.dumps(input_data)\n# Set the headers for the request\nheaders = {\"Content-Type\": \"application/json\"}\n# Send the POST request to the server\nresponse = requests.post(url, headers=headers, data=json_data)\n# Check the response status code\nif response.status_code == 200:\n    # If successful, print the prediction result\n    prediction = response.json()\n    print(\"Prediction:\", prediction)",
+        "detail": "prices-predictor-system.sample_predict",
+        "documentation": {}
+    },
+    {
+        "label": "headers",
+        "kind": 5,
+        "importPath": "prices-predictor-system.sample_predict",
+        "description": "prices-predictor-system.sample_predict",
+        "peekOfCode": "headers = {\"Content-Type\": \"application/json\"}\n# Send the POST request to the server\nresponse = requests.post(url, headers=headers, data=json_data)\n# Check the response status code\nif response.status_code == 200:\n    # If successful, print the prediction result\n    prediction = response.json()\n    print(\"Prediction:\", prediction)\nelse:\n    # If there was an error, print the status code and the response",
+        "detail": "prices-predictor-system.sample_predict",
+        "documentation": {}
+    },
+    {
+        "label": "response",
+        "kind": 5,
+        "importPath": "prices-predictor-system.sample_predict",
+        "description": "prices-predictor-system.sample_predict",
+        "peekOfCode": "response = requests.post(url, headers=headers, data=json_data)\n# Check the response status code\nif response.status_code == 200:\n    # If successful, print the prediction result\n    prediction = response.json()\n    print(\"Prediction:\", prediction)\nelse:\n    # If there was an error, print the status code and the response\n    print(f\"Error: {response.status_code}\")\n    print(response.text)",
+        "detail": "prices-predictor-system.sample_predict",
+        "documentation": {}
+    }
+]
